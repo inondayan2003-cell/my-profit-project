@@ -1,0 +1,35 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 20px;
+  background-color: #333;
+  flex-wrap: wrap;
+}
+
+.nav-buttons button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: 'Assistant', sans-serif;
+  transition: background-color 0.3s;
+}
+
+.nav-buttons button:hover {
+  background-color: #45a049;
+}
+
+.nav-buttons button:active {
+  background-color: #3d8b40;
+}
+
